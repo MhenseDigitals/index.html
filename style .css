@@ -1,0 +1,190 @@
+*{
+	margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+header{
+	display: flex;
+	padding: 20px;
+	align-items: center;
+	align-content: center;
+	justify-content: space-between;
+	height: 70px;
+	position: sticky;
+}
+img{
+	width: 90px;
+	height: 80px;
+
+}
+nav{
+	display: flex;
+align-content: right;
+
+}
+nav ul{
+
+	display: flex;
+	gap: 40px;
+	list-style: none;
+}
+nav ul li a{
+	text-decoration: none;
+	color: black;
+}
+button{
+	width: 120px;
+	height: 45px;
+	gap: 20px;
+
+	border-color: none;
+	background-color: black;
+	color: white;
+}
+.a{
+    text-align: center;
+	background-position: center;      
+  	background-size: cover;           
+  	background-repeat: no-repeat;
+	display: flex;
+	height: 100vh;
+	background-image:
+	linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.84)),
+	url(SG8bw.jpg);
+    font-weight: bold;
+	background-position: center;
+
+	
+}
+.herot{
+	font-family:Roboto;
+	padding-left: 190px;
+font-size: 58px;
+font-family:Poppins;
+color: blue;
+padding-right: 112px;
+padding-top: 260px;
+}
+.heroi{
+	margin-right: 78px;
+height: 623px;
+width: 427px;
+}
+@font-face{
+	src: url(Poppins.ttf);
+	font-family: Poppins;
+	src: url(Roboto.ttf);
+	font-family: Roboto;
+}
+}
+.bt{
+	padding-left: 40px;
+	color: blue; 
+	font-size: 17px;
+		font-family: Roboto;
+}
+.aboutbutton{
+	margin-left: 240px;
+	border-color: blue;
+	background: white;
+	background-color: white;
+	width: 170px;
+	text-decoration: none;
+	align-content: center;
+	color: blue;
+	cursor: pointer;
+	height: 33px;
+	border-radius: 5px;
+
+}
+.aboutbutton a{
+	text-decoration: none;
+	color: blue;
+
+}
+#desc{
+	color: grey;
+	font-size: 24px;
+	overflow: hidden;
+	font-weight: lighter;
+}
+#oracle{
+	background-color: blue;
+	font-size: 16px;
+	width: 230px;
+	text-align: center;
+	border: 1px blue;
+	cursor: pointer;
+	color: white;
+	align-content: left;
+	left: 30px;
+border-radius: 6px;
+}
+.buttons{
+gap: 60px;
+}
+#serve{
+	text-align: center;
+	background:none;
+	font-size: 16px;
+	text-align: center;
+	align-content: right;
+	width: 230px;
+	right: 30px;
+	border: 1px solid;
+	cursor: pointer;
+	color: white;
+	border-radius: 6px;
+	padding-right: 20px;
+}
+.b{
+	display: flex;
+	height: 22em;
+}
+.b strong{
+	padding-bottom: 30px;
+}
+.ab1{
+	border: 1px;
+}
+.asd{
+	padding-right: 30px;
+}
+.abbo{
+	display: flex;
+	padding-bottom: 28px;
+}
+.abbi{
+	display: flex;
+}
+.aboutbox{
+	width: 270px;
+	height: 120px;
+	font-size: 27px;
+	padding: 20px;
+	margin-left: 20px;
+	border-radius: 4px;
+	margin-top: 10px;
+}
+.aboutbox{
+	border: 1px groove;
+}
+#ab1{
+	padding-left: 5px;
+}
+.numa{
+	color: blue;
+	font-family: Roboto;
+	
+}
+.capa {
+	font-size: 14px;
+	color: #424140;
+	font-family: Roboto;
+	
+}
+.capa a{
+	text-decoration: none;
+}
+
